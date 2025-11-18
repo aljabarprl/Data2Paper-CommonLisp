@@ -1,0 +1,9 @@
+\contentsline {section}{\numberline {1}Pendahuluan}{2}{}%
+\contentsline {section}{\numberline {2}Tinjauan Literatur}{2}{}%
+\contentsline {section}{\numberline {3}Metodologi Data dan Analisis}{2}{}%
+\contentsline {section}{\numberline {4}Hasil Analisis}{2}{}%
+\contentsline {subsection}{\numberline {4.1}Perbandingan Volatilitas dan Pengembalian}{2}{}%
+\contentsline {subsection}{\numberline {4.2}Analisis Korelasi}{3}{}%
+\contentsline {section}{\numberline {5}Diskusi dan Keterbatasan}{3}{}%
+\contentsline {section}{\numberline {6}Kesimpulan}{3}{}%
+\contentsline {section}{\numberline {7}Daftar Pustaka}{4}{}%

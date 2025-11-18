@@ -1,0 +1,53 @@
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{geometry} 
+\usepackage{longtable} 
+
+\usepackage[backend=biber, 
+            style=authoryear, 
+            natbib=true]{biblatex} 
+\addbibresource{references.bib} 
+
+\title{Analisis Dinamika Risiko dan Pengembalian Multi-Aset}
+\author{Pasa and Anomaly Teams}
+\date{2024-01-02 - 2024-01-31}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Pendahuluan}
+Analisis ini bertujuan untuk memberikan eksplorasi komprehensif mengenai dinamika pengembalian dan risiko dari aset utama: aset digital (raw\_prices.csv), komoditas (Emas), dan ekuitas pasar luas (S\&P 500). Tujuan utama adalah mengevaluasi sifat diversifikasi Bitcoin dalam portofolio investasi modern. Kripto telah menunjukkan karakteristik unik, seringkali berfungsi sebagai aset spekulatif \citep{Baur2016}, berbeda dengan aset keuangan konvensional. Data harga harian dikumpulkan untuk periode 2024.
+
+\section{Tinjauan Literatur}
+Studi empiris menunjukkan bahwa korelasi antar aset memiliki sifat dinamis, terutama selama periode tekanan pasar. Beberapa penelitian menemukan korelasi yang rendah atau negatif antara Bitcoin dan aset tradisional seperti saham, yang menunjukkan potensi diversifikasi \citep{Corbet2018}. Namun, ada juga bukti bahwa dalam periode volatilitas tinggi, keterkaitan antara aset seperti Emas, Bitcoin, dan ekuitas dapat meningkat secara signifikan \citep{Gkillas2020}. Secara teoritis, hubungan antara pengembalian yang diharapkan dan volatilitas dapat dipahami melalui kerangka kerja penetapan harga aset intertemporal, seperti yang diusulkan oleh \textcite{Merton1973}.
+
+\section{Metodologi Data dan Analisis}
+Data harga harian historis dikumpulkan untuk semua aset target. Harga untuk pasar ekuitas (S\&P 500) diperoleh dari sumber resmi, seperti yang didokumentasikan oleh \textcite{FRED\_SP500}. Pengembalian logaritmik harian (log returns) dihitung, dan risiko diukur menggunakan deviasi standar tahunan (volatilitas). Analisis selanjutnya mencakup pengukuran matriks korelasi untuk menilai hubungan linier antar aset.
+
+\section{Hasil Analisis}
+
+\subsection{Perbandingan Volatilitas dan Pengembalian}
+Tabel volatilitas di bawah ini menyajikan ringkasan statistik deskriptif kunci, termasuk pengembalian rata-rata, deviasi standar (volatilitas), dan Rasio Sharpe (Not added yet).
+\input{volatility_table.tex} 
+
+\subsection{Analisis Korelasi}
+Matriks korelasi menunjukkan hubungan antara pengembalian harian dari aset. Nilai korelasi yang rendah atau negatif, khususnya antara Bitcoin dan S\&P 500, akan mendukung klaim bahwa Bitcoin dapat berfungsi sebagai aset diversifikasi yang efektif.
+
+\input{correlation_matrix.tex}
+
+\section{Diskusi dan Keterbatasan}
+Hasil analisis mengkonfirmasi bahwa aset kripto menunjukkan volatilitas yang secara signifikan lebih tinggi daripada emas dan ekuitas pasar, menggarisbawahi profil risiko yang unik. Keterbatasan utama dari laporan ini adalah ketergantungan pada data harga penutupan harian dan asumsi bahwa volatilitas tetap stasioner selama periode analisis.
+
+\section{Kesimpulan}
+Analisis yang diharapkan akan mengkonfirmasi bahwa aset digital, meskipun memiliki potensi pengembalian tinggi, juga membawa risiko yang jauh lebih besar. Dalam konteks portofolio, sifat korelasi rendah dari aset ini akan mendukung peran mereka sebagai alat diversifikasi.
+
+\section{Daftar Pustaka}
+\printbibliography
+\end{document}

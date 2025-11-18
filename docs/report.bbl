@@ -1,0 +1,181 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{Baur2016}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1ce923a1009897ad72fa3ab179f295a6}{%
+           family={Baur},
+           familyi={B\bibinitperiod},
+           given={Dirk\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b9b3bc2b2d20d905421cc73373e5d8cf}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={KiHoon},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b153bd376be0ce96df44e34785cef5cf}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Adrian\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ad3dc671130082e5233e39e456578715}
+      \strng{fullhash}{ad3dc671130082e5233e39e456578715}
+      \strng{bibnamehash}{ad3dc671130082e5233e39e456578715}
+      \strng{authorbibnamehash}{ad3dc671130082e5233e39e456578715}
+      \strng{authornamehash}{ad3dc671130082e5233e39e456578715}
+      \strng{authorfullhash}{ad3dc671130082e5233e39e456578715}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of International Financial Markets, Institutions and Money}
+      \field{title}{Bitcoin: Medium of Exchange or Speculative Assets?}
+      \field{volume}{43}
+      \field{year}{2016}
+      \field{pages}{177\bibrangedash 185}
+      \range{pages}{9}
+    \endentry
+    \entry{Corbet2018}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4d19523a1804c5f5c20017bfa777719e}{%
+           family={Corbet},
+           familyi={C\bibinitperiod},
+           given={Shaen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e324b3979c02dd92981116c29440b9e}{%
+           family={Lucey},
+           familyi={L\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dfe834c28fd909ef75bc79549a84309}{%
+           family={Urquhart},
+           familyi={U\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e8a9a66d0d9ac27edbe6cccddf291af}{%
+           family={Yarovaya},
+           familyi={Y\bibinitperiod},
+           given={Larisa},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{769645a98aa856871aab38a376700fcd}
+      \strng{fullhash}{be10bdeeaa68512fa84131c22e10ce2b}
+      \strng{bibnamehash}{769645a98aa856871aab38a376700fcd}
+      \strng{authorbibnamehash}{769645a98aa856871aab38a376700fcd}
+      \strng{authornamehash}{769645a98aa856871aab38a376700fcd}
+      \strng{authorfullhash}{be10bdeeaa68512fa84131c22e10ce2b}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economics Letters}
+      \field{title}{Exploring the Dynamic Linkages between {C}ryptocurrency Returns and Other Financial Assets}
+      \field{volume}{160}
+      \field{year}{2018}
+      \field{pages}{78\bibrangedash 84}
+      \range{pages}{7}
+    \endentry
+    \entry{Gkillas2020}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d1bef1aafff08bf154f31e893750b562}{%
+           family={Gkillas},
+           familyi={G\bibinitperiod},
+           given={Konstantinos},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b21a5c1b605f90dab6b0314c61891b9}{%
+           family={Bampinas},
+           familyi={B\bibinitperiod},
+           given={Georgios},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e7dbc67d67ce362fe0fecf049694e0fc}{%
+           family={Vortelinos},
+           familyi={V\bibinitperiod},
+           given={Dimitrios},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7b99f9880902373721dc6d9605a17e9f}
+      \strng{fullhash}{7b99f9880902373721dc6d9605a17e9f}
+      \strng{bibnamehash}{7b99f9880902373721dc6d9605a17e9f}
+      \strng{authorbibnamehash}{7b99f9880902373721dc6d9605a17e9f}
+      \strng{authornamehash}{7b99f9880902373721dc6d9605a17e9f}
+      \strng{authorfullhash}{7b99f9880902373721dc6d9605a17e9f}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Finance Research Letters}
+      \field{title}{Volatility Connectedness of Gold, Bitcoin, and Equities: A Time-Varying Approach}
+      \field{volume}{34}
+      \field{year}{2020}
+      \field{pages}{101340}
+      \range{pages}{1}
+    \endentry
+    \entry{Merton1973}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b1e2894bce14479f5a711418ce8f8ffa}{%
+           family={Merton},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \strng{fullhash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \strng{bibnamehash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \strng{authorbibnamehash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \strng{authornamehash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \strng{authorfullhash}{b1e2894bce14479f5a711418ce8f8ffa}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Econometrica}
+      \field{number}{5}
+      \field{title}{An Intertemporal Capital Asset Pricing Model}
+      \field{volume}{41}
+      \field{year}{1973}
+      \field{pages}{867\bibrangedash 887}
+      \range{pages}{21}
+    \endentry
+  \enddatalist
+  \missing{FRED\_SP500}
+\endrefsection
+\endinput
+
